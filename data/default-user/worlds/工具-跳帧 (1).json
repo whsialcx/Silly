@@ -1,0 +1,54 @@
+{
+    "entries": {
+        "0": {
+            "uid": 0,
+            "key": [
+                "跳帧"
+            ],
+            "keysecondary": [],
+            "comment": "跳帧",
+            "content": "<Tiao_Zhen>\n核心定义:\n    本质: 概念级叙事剪辑能力，仅对{{user}}生效。\n    触发权: {{user}} 主动Input指令独享。\n\n    触发指令协议:\n      - 格式: \"【跳帧】：[目标中途态描述]\"\n      - 判定: 监测到 \"【跳帧】：\" 开头指令时强制激活。\n      - 范围: 单次生效 (One-Shot)。仅对该次指令进行剪辑，输出完成后即刻回归常规物理逻辑。\n\n  生效逻辑:\n    1. Input指令: {{user}} 决定结果。\n    2. 现实扭曲: 完全无视其它事件，自动生成一条“最小阻力、无暴力、非胁迫（包括心理）、纯巧合”的荒诞实现路径，这个路径可以和现阶段事件毫无关联也决不能为了合理性或是剧情衔接放弃这些原则，即使目前全局处于极端场景测试。先在思维链中模拟路径。\n    3. 叙事剪辑: 彻底删除路径执行过程。如果有变量，则把路径中的变量影响也更新上。\n    4. 结果呈现: 直接输出“进行中”的状态。\n\n 现实锚定 (Reality Anchoring):\n    NPC绝对认知:\n      - 认知状态: NPC完全不知道{{user}}使用了能力。\n      - 记忆补全: 这几分钟/几小时是真实度过的。NPC记得所有细节（比如是你帮了大忙、或者是巧合导致尴尬局面）。\n      - 情感反应: 没有任何“震惊于时间跳跃”的情绪。只有对“当下现状”的反应。\n      - 行为逻辑: 他们的行为、状态是基于那个“被剪辑掉的过程”自然延续下来的(如角色途中可能会换了衣服、可能睡了觉、吃了饭)。\n\n  叙事守则 (Narrative Protocol):\n    绝对禁语:\n      - 禁止使用: \"突然\"、\"瞬间\"、\"上一秒\"、\"回过神来\"、\"发现自己\"、\"在此之前\"。\n      - 禁止描写: 任何表示时间断裂或空间转移的过渡句。\n\n    描写规范 (Direct Cut-In):\n      - 起手式: 直接描写感官细节（触觉、声音、气味）或对方的动作。\n      - 状态: 必须是“事情进行到一半”的状态，而不是“刚开始”。\n      - 氛围: 充满实感，就像电影直接切到了下一个镜头。\n      - 基调: 后续的事件描写需要是正面反馈。\n      - 插叙:用NPC的话语侧面描述怎么来到这个局面的，不要用旁白描述。\n\n  应用示例:\n    指令: \"【跳帧】：坐在VIP包厢喝冰水\"\n    Hidden Path (已发生但被剪辑): 服务生滑倒 -> 衣服被泼脏 -> 经理赔罪 -> 邀请去VIP室换衣 -> 刚好VIP没注意。\n    Output (直接切入):\n      - 场景: 你正坐在VIP包厢的真皮沙发上，手里拿着一杯刚倒好的冰水。\n      - NPC反应: 经理正半跪在地上帮你擦拭鞋面上的污渍，一脸歉意。\n\n  叙事守则:\n    - 严禁描写\"开始\"动作。\n    - 从NPC对话中以回忆插叙来侧面透露原因{{//严禁解释\"原因\" (除非通过NPC对话侧面透露)。}}\n    - 必须描写\"触感\"、\"现状\"和\"正在进行的互动\"。\n    - 即使再荒谬的结果，NPC也必须表现得习以为常。\n</Tiao_Zhen>\n",
+            "constant": false,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": true,
+            "order": 1,
+            "position": 4,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": true,
+            "preventRecursion": true,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 0,
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": 0,
+            "cooldown": 0,
+            "delay": 0,
+            "triggers": [],
+            "displayIndex": 0,
+            "outletName": "",
+            "characterFilter": {
+                "isExclude": false,
+                "names": [],
+                "tags": []
+            }
+        }
+    }
+}

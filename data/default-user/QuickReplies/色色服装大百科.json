@@ -1,0 +1,30 @@
+{
+    "version": 2,
+    "name": "色色服装大百科",
+    "disableSend": false,
+    "placeBeforeInput": false,
+    "injectInput": false,
+    "color": "rgba(216, 19, 19, 0)",
+    "onlyBorderColor": true,
+    "qrList": [
+        {
+            "id": 2,
+            "showLabel": false,
+            "label": "色色服装大百科",
+            "title": "",
+            "message": "/send 色色服装大百科 |",
+            "contextList": [],
+            "preventAutoExecute": true,
+            "isHidden": false,
+            "executeOnStartup": false,
+            "executeOnUser": false,
+            "executeOnAi": false,
+            "executeOnChatChange": false,
+            "executeOnGroupMemberDraft": false,
+            "executeOnNewChat": false,
+            "executeBeforeGeneration": false,
+            "automationId": ""
+        }
+    ],
+    "idIndex": 2
+}

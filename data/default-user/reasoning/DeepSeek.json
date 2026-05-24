@@ -1,0 +1,6 @@
+{
+    "name": "DeepSeek",
+    "prefix": "<thinking>",
+    "suffix": "</thinking>",
+    "separator": "\n\n"
+}

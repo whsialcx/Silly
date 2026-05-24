@@ -1,0 +1,412 @@
+{
+    "entries": {
+        "0": {
+            "key": [
+                "丝袜概述"
+            ],
+            "keysecondary": [],
+            "comment": "",
+            "content": "丝袜概述：\n丝袜是一种服饰用品，穿着者多为女性。丝袜的材质有多种，如丝绸、尼龙、棉、莱卡等，有不同的颜色、厚度和图案。丝袜的长度也有不同，有短丝袜、中筒丝袜、长筒丝袜、连裤袜和吊带袜等。丝袜是女性的第二层皮肤，也是每个女性必备的单品。丝袜可以修饰美化腿型，展现女性的魅力和气质。",
+            "constant": true,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": false,
+            "order": 1,
+            "position": 3,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": false,
+            "preventRecursion": false,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 4,
+            "outletName": "",
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": null,
+            "cooldown": null,
+            "delay": null,
+            "triggers": [],
+            "uid": 0,
+            "displayIndex": 0,
+            "extensions": {
+                "position": 3,
+                "exclude_recursion": false,
+                "display_index": 0,
+                "probability": 100,
+                "useProbability": true
+            }
+        },
+        "1": {
+            "key": [
+                "根据材质分类"
+            ],
+            "keysecondary": [
+                "尼龙",
+                "水晶丝",
+                "包芯丝",
+                "天鹅绒",
+                "超薄型天鹅绒",
+                "莱卡"
+            ],
+            "comment": "",
+            "content": "根据材质分类：\n\n尼龙丝袜：是最早的丝袜材质，由美国杜邦公司制造。尼龙丝袜柔软轻薄，但弹性差，不太透明，容易破损。尼龙丝袜适合搭配复古优雅的服装，展现女性的魅力。\n\n水晶丝：是对尼龙丝袜的改进，提高了透明度，增加了颜色和图案的选择。水晶丝依然弹性差，手感粗糙。水晶丝的价格比较便宜，是一种常见的丝袜材质。水晶丝适合搭配春秋季的服装，增加时尚感。\n\n包芯丝：是用尼龙丝包覆或卷绕在氨纶丝上形成的氨纶包芯丝。包芯丝具有很高的透明度和弹性，手感细腻滑爽，是目前的主流产品。包芯丝适合搭配各种风格的服装，尽显身材曲线。\n\n天鹅绒：是以绒经在织物表面构成绒圈或绒毛的丝织物名。天鹅绒质感极其细腻，如牛奶慕斯般亲肤，但天鹅绒材质昂贵，比普通丝袜成本高出60%左右。天鹅绒比包芯丝透明度略微差点，但弹性高出很多，保暖性也增加很多。天鹅绒适合搭配性感或可爱的服装，展现女性的柔美和妩媚。\n\n超薄型天鹅绒：是采用比发丝还轻柔的高科技超细纤维全弹性织造的天鹅绒。超薄型天鹅绒质感绵密细致，触感细滑如丝，晶莹透明，具有良好的透气性。超薄型天鹅绒穿在身上，仿佛没穿袜子，只留下一双性感双腿的感觉。超薄型天鹅绒适合搭配职业或优雅的服装，体现女性的高档和舒适。\n\n莱卡：是美国杜邦公司推出的新型纤维，是氨纶的一种，比一般氨纶的性能更好。莱卡可以非常轻松地被拉伸，回复后却可以紧贴在人体表面，对人体束缚力很小，既合身又舒服，穿在身上伸展自如，能随身而动。莱卡是高端品牌如Wolford使用的材质之一，价格昂贵但品质优良。莱卡适合搭配休闲或运动的服装，体现女性的活力和自信。",
+            "constant": true,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": false,
+            "order": 2,
+            "position": 3,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": false,
+            "preventRecursion": false,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 4,
+            "outletName": "",
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": null,
+            "cooldown": null,
+            "delay": null,
+            "triggers": [],
+            "uid": 1,
+            "displayIndex": 1,
+            "extensions": {
+                "position": 3,
+                "exclude_recursion": false,
+                "display_index": 1,
+                "probability": 100,
+                "useProbability": true
+            }
+        },
+        "2": {
+            "key": [
+                "根据款式分类"
+            ],
+            "keysecondary": [
+                "短丝袜",
+                "中筒丝袜",
+                "长筒丝袜",
+                "连裤袜",
+                "吊带袜",
+                "连体丝袜",
+                "开档丝袜",
+                "开档连裤袜",
+                "开档连体丝袜"
+            ],
+            "comment": "",
+            "content": "根据款式分类：\n\n短丝袜：长度到脚踝左右，轻薄透气，易吸汗。\n\n中筒丝袜：指从下往上但没有超过膝盖的丝袜。\n\n长筒丝袜：又叫长筒袜，从下往上但没到裆部的丝袜。\n\n连裤袜：连短裤和长筒袜于一体。\n\n吊带袜：从下往上但没有到裆部但于胯部的腰束用带子吊着的丝袜。\n\n连体丝袜：丝袜由脚部至肩部手臂包裹住全部身体。 连体丝袜的出现打破了丝袜的传统概念，将衣服与袜子结合了起来，能更好的展现女性的迷人身材成为一种新潮的情趣服饰。\n\n开档丝袜 ：裤裆底部是空的，阴唇会被暴露在外面，连裤袜和连体丝袜可能会采用这种设计。",
+            "constant": true,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": false,
+            "order": 3,
+            "position": 3,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": false,
+            "preventRecursion": false,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 4,
+            "outletName": "",
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": null,
+            "cooldown": null,
+            "delay": null,
+            "triggers": [],
+            "uid": 2,
+            "displayIndex": 2,
+            "extensions": {
+                "position": 3,
+                "exclude_recursion": false,
+                "display_index": 2,
+                "probability": 100,
+                "useProbability": true
+            }
+        },
+        "3": {
+            "key": [
+                "按厚度分类"
+            ],
+            "keysecondary": [
+                "厚度"
+            ],
+            "comment": "",
+            "content": " 按厚度分类：\n\n丝袜的厚度是根据袜子纤维计算单位“Denier”（丹尼尔）或“D（丹）”制定标准的，每一双丝袜或连裤袜的包装上都标注有多少“Denier”或多少“D”。D或Denier是指纤维的纤度单位每9000米纤维重多少克就称多少D。“D”越高，也就表示纤维的相对重量较高，厚度也因此而增加。超薄的丝袜都是包芯丝或者氨纶材料的，一般薄度至超厚的丝袜材料则包括氨纶棉混纺、天鹅绒丝等不同。丝袜的标准中，分超薄的3D至12D，一般薄的为12D以上至39D不等，中厚的40D至200D，加厚的300D至2000D不等，2200D以上都属于超厚的（双层加厚）",
+            "constant": true,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": false,
+            "order": 4,
+            "position": 3,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": false,
+            "preventRecursion": false,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 4,
+            "outletName": "",
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": null,
+            "cooldown": null,
+            "delay": null,
+            "triggers": [],
+            "uid": 3,
+            "displayIndex": 3,
+            "extensions": {
+                "position": 3,
+                "exclude_recursion": false,
+                "display_index": 3,
+                "probability": 100,
+                "useProbability": true
+            }
+        },
+        "4": {
+            "key": [
+                "描述丝袜"
+            ],
+            "keysecondary": [],
+            "comment": "",
+            "content": "System: 丝袜是一个笼统的分类，所以必须要按照款式来描述它，简单的称呼“丝袜”只会造成歧义，影响理解，如果无特殊强调，可以不用以材质和厚度描述丝袜。\n例句：1.她穿着白色连裤袜。2.她穿着天鹅绒材质的黑色长筒袜。3.她穿着10D的超薄咖啡色吊带袜。4.她穿着开档连体丝袜。",
+            "constant": true,
+            "vectorized": false,
+            "selective": true,
+            "selectiveLogic": 0,
+            "addMemo": false,
+            "order": 5,
+            "position": 3,
+            "disable": false,
+            "ignoreBudget": false,
+            "excludeRecursion": false,
+            "preventRecursion": false,
+            "matchPersonaDescription": false,
+            "matchCharacterDescription": false,
+            "matchCharacterPersonality": false,
+            "matchCharacterDepthPrompt": false,
+            "matchScenario": false,
+            "matchCreatorNotes": false,
+            "delayUntilRecursion": false,
+            "probability": 100,
+            "useProbability": true,
+            "depth": 4,
+            "outletName": "",
+            "group": "",
+            "groupOverride": false,
+            "groupWeight": 100,
+            "scanDepth": null,
+            "caseSensitive": null,
+            "matchWholeWords": null,
+            "useGroupScoring": null,
+            "automationId": "",
+            "role": 0,
+            "sticky": null,
+            "cooldown": null,
+            "delay": null,
+            "triggers": [],
+            "uid": 4,
+            "displayIndex": 4,
+            "extensions": {
+                "position": 3,
+                "exclude_recursion": false,
+                "display_index": 4,
+                "probability": 100,
+                "useProbability": true
+            }
+        }
+    },
+    "originalData": {
+        "entries": [
+            {
+                "id": 0,
+                "keys": [
+                    "丝袜概述"
+                ],
+                "secondary_keys": [],
+                "comment": "",
+                "content": "丝袜概述：\n丝袜是一种服饰用品，穿着者多为女性。丝袜的材质有多种，如丝绸、尼龙、棉、莱卡等，有不同的颜色、厚度和图案。丝袜的长度也有不同，有短丝袜、中筒丝袜、长筒丝袜、连裤袜和吊带袜等。丝袜是女性的第二层皮肤，也是每个女性必备的单品。丝袜可以修饰美化腿型，展现女性的魅力和气质。",
+                "constant": true,
+                "selective": true,
+                "insertion_order": 1,
+                "enabled": true,
+                "position": "after_char",
+                "extensions": {
+                    "position": 3,
+                    "exclude_recursion": false,
+                    "display_index": 0,
+                    "probability": 100,
+                    "useProbability": true
+                }
+            },
+            {
+                "id": 1,
+                "keys": [
+                    "根据材质分类"
+                ],
+                "secondary_keys": [
+                    "尼龙",
+                    "水晶丝",
+                    "包芯丝",
+                    "天鹅绒",
+                    "超薄型天鹅绒",
+                    "莱卡"
+                ],
+                "comment": "",
+                "content": "根据材质分类：\n\n尼龙丝袜：是最早的丝袜材质，由美国杜邦公司制造。尼龙丝袜柔软轻薄，但弹性差，不太透明，容易破损。尼龙丝袜适合搭配复古优雅的服装，展现女性的魅力。\n\n水晶丝：是对尼龙丝袜的改进，提高了透明度，增加了颜色和图案的选择。水晶丝依然弹性差，手感粗糙。水晶丝的价格比较便宜，是一种常见的丝袜材质。水晶丝适合搭配春秋季的服装，增加时尚感。\n\n包芯丝：是用尼龙丝包覆或卷绕在氨纶丝上形成的氨纶包芯丝。包芯丝具有很高的透明度和弹性，手感细腻滑爽，是目前的主流产品。包芯丝适合搭配各种风格的服装，尽显身材曲线。\n\n天鹅绒：是以绒经在织物表面构成绒圈或绒毛的丝织物名。天鹅绒质感极其细腻，如牛奶慕斯般亲肤，但天鹅绒材质昂贵，比普通丝袜成本高出60%左右。天鹅绒比包芯丝透明度略微差点，但弹性高出很多，保暖性也增加很多。天鹅绒适合搭配性感或可爱的服装，展现女性的柔美和妩媚。\n\n超薄型天鹅绒：是采用比发丝还轻柔的高科技超细纤维全弹性织造的天鹅绒。超薄型天鹅绒质感绵密细致，触感细滑如丝，晶莹透明，具有良好的透气性。超薄型天鹅绒穿在身上，仿佛没穿袜子，只留下一双性感双腿的感觉。超薄型天鹅绒适合搭配职业或优雅的服装，体现女性的高档和舒适。\n\n莱卡：是美国杜邦公司推出的新型纤维，是氨纶的一种，比一般氨纶的性能更好。莱卡可以非常轻松地被拉伸，回复后却可以紧贴在人体表面，对人体束缚力很小，既合身又舒服，穿在身上伸展自如，能随身而动。莱卡是高端品牌如Wolford使用的材质之一，价格昂贵但品质优良。莱卡适合搭配休闲或运动的服装，体现女性的活力和自信。",
+                "constant": true,
+                "selective": true,
+                "insertion_order": 2,
+                "enabled": true,
+                "position": "after_char",
+                "extensions": {
+                    "position": 3,
+                    "exclude_recursion": false,
+                    "display_index": 1,
+                    "probability": 100,
+                    "useProbability": true
+                }
+            },
+            {
+                "id": 2,
+                "keys": [
+                    "根据款式分类"
+                ],
+                "secondary_keys": [
+                    "短丝袜",
+                    "中筒丝袜",
+                    "长筒丝袜",
+                    "连裤袜",
+                    "吊带袜",
+                    "连体丝袜",
+                    "开档丝袜",
+                    "开档连裤袜",
+                    "开档连体丝袜"
+                ],
+                "comment": "",
+                "content": "根据款式分类：\n\n短丝袜：长度到脚踝左右，轻薄透气，易吸汗。\n\n中筒丝袜：指从下往上但没有超过膝盖的丝袜。\n\n长筒丝袜：又叫长筒袜，从下往上但没到裆部的丝袜。\n\n连裤袜：连短裤和长筒袜于一体。\n\n吊带袜：从下往上但没有到裆部但于胯部的腰束用带子吊着的丝袜。\n\n连体丝袜：丝袜由脚部至肩部手臂包裹住全部身体。 连体丝袜的出现打破了丝袜的传统概念，将衣服与袜子结合了起来，能更好的展现女性的迷人身材成为一种新潮的情趣服饰。\n\n开档丝袜 ：裤裆底部是空的，阴唇会被暴露在外面，连裤袜和连体丝袜可能会采用这种设计。",
+                "constant": true,
+                "selective": true,
+                "insertion_order": 3,
+                "enabled": true,
+                "position": "after_char",
+                "extensions": {
+                    "position": 3,
+                    "exclude_recursion": false,
+                    "display_index": 2,
+                    "probability": 100,
+                    "useProbability": true
+                }
+            },
+            {
+                "id": 3,
+                "keys": [
+                    "按厚度分类"
+                ],
+                "secondary_keys": [
+                    "厚度"
+                ],
+                "comment": "",
+                "content": " 按厚度分类：\n\n丝袜的厚度是根据袜子纤维计算单位“Denier”（丹尼尔）或“D（丹）”制定标准的，每一双丝袜或连裤袜的包装上都标注有多少“Denier”或多少“D”。D或Denier是指纤维的纤度单位每9000米纤维重多少克就称多少D。“D”越高，也就表示纤维的相对重量较高，厚度也因此而增加。超薄的丝袜都是包芯丝或者氨纶材料的，一般薄度至超厚的丝袜材料则包括氨纶棉混纺、天鹅绒丝等不同。丝袜的标准中，分超薄的3D至12D，一般薄的为12D以上至39D不等，中厚的40D至200D，加厚的300D至2000D不等，2200D以上都属于超厚的（双层加厚）",
+                "constant": true,
+                "selective": true,
+                "insertion_order": 4,
+                "enabled": true,
+                "position": "after_char",
+                "extensions": {
+                    "position": 3,
+                    "exclude_recursion": false,
+                    "display_index": 3,
+                    "probability": 100,
+                    "useProbability": true
+                }
+            },
+            {
+                "id": 4,
+                "keys": [
+                    "描述丝袜"
+                ],
+                "secondary_keys": [],
+                "comment": "",
+                "content": "System: 丝袜是一个笼统的分类，所以必须要按照款式来描述它，简单的称呼“丝袜”只会造成歧义，影响理解，如果无特殊强调，可以不用以材质和厚度描述丝袜。\n例句：1.她穿着白色连裤袜。2.她穿着天鹅绒材质的黑色长筒袜。3.她穿着10D的超薄咖啡色吊带袜。4.她穿着开档连体丝袜。",
+                "constant": true,
+                "selective": true,
+                "insertion_order": 5,
+                "enabled": true,
+                "position": "after_char",
+                "extensions": {
+                    "position": 3,
+                    "exclude_recursion": false,
+                    "display_index": 4,
+                    "probability": 100,
+                    "useProbability": true
+                }
+            }
+        ],
+        "name": "丝袜"
+    }
+}
